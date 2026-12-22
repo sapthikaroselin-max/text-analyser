@@ -1,0 +1,6 @@
+# compiled output
+*.o
+*.out
+*.exe
+analyser
+marks
